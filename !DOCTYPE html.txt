@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<body>
+<div id="h"></div>
+<script>
+var v=0,f=1,t="text_growing",color;
+function a()
+{
+if(f==1)v+=5,color="red";else v-=5,color="blue";
+document.getElementById("h").innerHTML="<h1 style=\"font_size="+v+"px;margin:opx;color:"+color+"/"><b>"+t+"</b></h1>";
+if(v==50) f=0,t="TEXT-SHRINKING";
+if(V==5) F=1,t="text-growing";
+c();}
+function c()
+{
+set timeout(a,300);}
+c();
+</script>
+</body>
+</html>
